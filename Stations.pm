@@ -53,10 +53,10 @@ my $stations = { map {
 		id => 3,
 		name => 'PLUGIN_RADIO_PARADISE_ECLECTIC_MIX',
 		flac_interactive => 'radioparadise://4-3.flac',
-		flac => 'http://stream.radioparadise.com/eclectic-flac',
-		aac_320 => 'http://stream.radioparadise.com/eclectic-320',
-		aac_128 => 'http://stream.radioparadise.com/eclectic-128',
-		mp3 => 'http://stream.radioparadise.com/eclectic-192'
+		flac => 'http://stream.radioparadise.com/global-flac',
+		aac_320 => 'http://stream.radioparadise.com/global-320',
+		aac_128 => 'http://stream.radioparadise.com/global-128',
+		mp3 => 'http://stream.radioparadise.com/global-192'
 	},
 	{
 		tag => 'beyond',
@@ -69,15 +69,14 @@ my $stations = { map {
 		mp3 => 'http://stream.radioparadise.com/beyond-192'
 	},
 	{
-		tag => 'serenity',
-		id => 42,
-		name => 'PLUGIN_RADIO_PARADISE_SERENITY',
-		# flac_interactive => 'radioparadise://4-42.flac',
-		# flac => 'http://stream.radioparadise.com/serenity-flac',
-		# aac_320 => 'http://stream.radioparadise.com/serenity-320',
-		# aac_128 => 'http://stream.radioparadise.com/serenity-128',
-		aac => 'http://stream.radioparadise.com/serenity',
-		# mp3 => 'http://stream.radioparadise.com/serenity-192'
+		tag => 'velvet',
+		id => 9,
+		name => 'PLUGIN_RADIO_PARADISE_VELVET',
+		flac_interactive => 'radioparadise://4-9.flac',
+		flac => 'http://stream.radioparadise.com/velvet-flac',
+		aac_320 => 'http://stream.radioparadise.com/velvet-320',
+		aac_128 => 'http://stream.radioparadise.com/velvet-128',
+		mp3 => 'http://stream.radioparadise.com/velvet-192'
 	},
 	{
 		tag => 'parasoul',
@@ -90,14 +89,35 @@ my $stations = { map {
 		mp3 => 'http://stream.radioparadise.com/parasoul-192'
 	},
 	{
-		tag => 'velvet',
-		id => 9,
-		name => 'PLUGIN_RADIO_PARADISE_VELVET',
-		flac_interactive => 'radioparadise://4-9.flac',
-		flac => 'http://stream.radioparadise.com/velvet-flac',
-		aac_320 => 'http://stream.radioparadise.com/velvet-320',
-		aac_128 => 'http://stream.radioparadise.com/velvet-128',
-		mp3 => 'http://stream.radioparadise.com/velvet-192'
+		tag => 'serenity',
+		id => 42,
+		name => 'PLUGIN_RADIO_PARADISE_SERENITY',
+		flac_interactive => 'radioparadise://4-42.flac',
+		# flac => 'http://stream.radioparadise.com/serenity-flac',
+		# aac_320 => 'http://stream.radioparadise.com/serenity-320',
+		# aac_128 => 'http://stream.radioparadise.com/serenity-128',
+		aac => 'http://stream.radioparadise.com/serenity',
+		# mp3 => 'http://stream.radioparadise.com/serenity-192'
+	},
+	{
+		tag => 'kfat',
+		id => 945,
+		name => 'PLUGIN_RADIO_PARADISE_KFAT',
+		flac_interactive => 'radioparadise://4-945.flac',
+		flac => 'http://stream.radioparadise.com/kfat-flac',
+		aac_320 => 'http://stream.radioparadise.com/kfat-320',
+		aac_128 => 'http://stream.radioparadise.com/kfat-128',
+		mp3 => 'http://stream.radioparadise.com/kfat-192'
+	},
+	{
+		tag => 'radio2050',
+		id => 2050,
+		name => 'PLUGIN_RADIO_PARADISE_RADIO2050',
+		flac_interactive => 'radioparadise://4-2050.flac',
+		flac => 'http://stream.radioparadise.com/radio2050-flac',
+		aac_320 => 'http://stream.radioparadise.com/radio2050-320',
+		aac_128 => 'http://stream.radioparadise.com/radio2050-128',
+		mp3 => 'http://stream.radioparadise.com/radio2050-192'
 	},
 ) };
 
